@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>에너지 절약 수칙</title>
+    <style>
+        /* Google Fonts에서 Noto Sans KR 폰트 가져오기 */
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&display=swap');
+
+        /* 기본 스타일 초기화 및 설정 */
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* 전체 레이아웃을 감싸는 컨테이너 */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* 페이지 헤더 스타일 */
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: #ffffff;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        header h1 {
+            color: #2c5282;
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        header p {
+            color: #555;
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 10px auto 0;
+        }
+
+        /* 카드 그리드 컨테이너 스타일 */
+        .tips-grid {
+            display: grid;
+            /* 화면 너비에 따라 자동으로 카드 개수 조절 */
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px; /* 카드 사이의 간격 */
+        }
+
+        /* 개별 카드 스타일 */
+        .card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.07);
+            /* 호버 효과를 위한 전환 효과 */
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        /* 카드에 마우스를 올렸을 때의 스타일 */
+        .card:hover {
+            background-color: #e2e8f0;
+            transform: translateY(-5px); /* 살짝 위로 올라가는 효과 */
+        }
+
+        .card .icon {
+            font-size: 3.5rem; /* 아이콘 크기 */
+            margin-bottom: 15px;
+            line-height: 1;
+        }
+
+        .card h3 {
+            margin-top: 0;
+            margin-bottom: 10px;
+            color: #2d3748;
+            font-size: 1.4rem;
+        }
+
+        .card p {
+            margin: 0;
+            color: #4a5568;
+            font-size: 1rem;
+        }
+
+        /* 푸터 스타일 */
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            color: #777;
+            font-size: 0.9rem;
+        }
+
+        /* 반응형 디자인을 위한 미디어 쿼리 */
+        /* 화면 너비가 768px 이하일 때 적용될 스타일 */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            .tips-grid {
+                /* 카드를 세로로 정렬 (한 줄에 하나씩) */
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>생활 속 에너지 절약 수칙 💡</h1>
+            <p>작은 실천이 모여 큰 변화를 만듭니다. 우리 모두를 위한 에너지 절약, 함께 시작해봐요!</p>
+        </header>
+
+        <main>
+            <div class="tips-grid">
+                <!-- 에너지 절약 수칙 카드 1 -->
+                <div class="card">
+                    <div class="icon">🔌</div>
+                    <h3>사용하지 않는 플러그 뽑기</h3>
+                    <p>대기전력으로 낭비되는 에너지를 차단하여 전기 요금을 절약할 수 있습니다.</p>
+                </div>
+
+                <!-- 에너지 절약 수칙 카드 2 -->
+                <div class="card">
+                    <div class="icon">🌡️</div>
+                    <h3>적정 실내 온도 유지</h3>
+                    <p>여름철에는 26℃ 이상, 겨울철에는 20℃ 이하로 설정하여 냉난방 에너지 소비를 줄입니다.</p>
+                </div>
+
+                <!-- 에너지 절약 수칙 카드 3 -->
+                <div class="card">
+                    <div class="icon">✨</div>
+                    <h3>고효율 가전제품 사용</h3>
+                    <p>에너지 소비 효율 1등급 제품을 선택하면 장기적으로 전기 요금을 크게 절약할 수 있습니다.</p>
+                </div>
+
+                <!-- 에너지 절약 수칙 카드 4 -->
+                <div class="card">
+                    <div class="icon">💡</div>
+                    <h3>LED 조명으로 교체하기</h3>
+                    <p>수명이 길고 에너지 효율이 높은 LED 조명을 사용하여 전기 사용량과 교체 비용을 줄입니다.</p>
+                </div>
+                
+                <!-- 에너지 절약 수칙 카드 5 -->
+                <div class="card">
+                    <div class="icon">💧</div>
+                    <h3>물 아껴 쓰기</h3>
+                    <p>설거지나 세수할 때 물을 받아서 사용하면 수도 요금과 물을 데우는 에너지를 모두 절약할 수 있습니다.</p>
+                </div>
+
+                <!-- 에너지 절약 수칙 카드 6 -->
+                <div class="card">
+                    <div class="icon">🚶‍♀️</div>
+                    <h3>가까운 거리는 걷기</h3>
+                    <p>자동차 대신 걷거나 자전거를 타면 탄소 배출을 줄이고 건강까지 챙길 수 있습니다.</p>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 에너지 절약 캠페인. All rights reserved.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
